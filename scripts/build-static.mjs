@@ -20,6 +20,7 @@ const esbuildBin = path.join(root, 'node_modules', 'esbuild', 'bin', 'esbuild')
 const publicEnv = {
   PROD: true,
   DEV: false,
+  VITE_PUBLIC_PREVIEW: process.env.CHRONIK_PUBLIC_PREVIEW === 'true',
   VITE_ORGANIZER_API_URL: '',
   VITE_SUPABASE_URL: '',
   VITE_SUPABASE_ANON_KEY: '',

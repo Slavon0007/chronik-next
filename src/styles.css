@@ -2874,3 +2874,6 @@ input[type='range']::-moz-range-thumb {
 .app { padding-bottom: 36px; }
 .privacy-map-gate { max-width: 660px; margin: auto; padding: 32px 24px; color: #24352b; line-height: 1.65; }
 @media (max-width: 760px) { .legal-links { font-size: 11px; gap: 6px 12px; } .privacy-map-gate { padding-top: 120px; } }
+
+.public-preview-notice { flex-basis: 100%; text-align: center; color: #753b0c; font-weight: 600; }
+body:has(.public-preview-notice) .app { padding-bottom: 65px; }

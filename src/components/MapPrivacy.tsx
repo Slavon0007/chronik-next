@@ -25,6 +25,7 @@ export function MapPrivacyGate({ children, onList, onFilters }: { children: Reac
 export function LegalLinks() {
   const { allowed, change } = useContext(MapPrivacy)
   return <nav className="legal-links" aria-label="Rechtliche Informationen">
+    {import.meta.env.VITE_PUBLIC_PREVIEW && <span className="public-preview-notice">Öffentliche Testversion · Rechtliche Angaben noch unvollständig</span>}
     <a href="./impressum.html">Impressum</a>
     <a href="./datenschutz.html">Datenschutz</a>
     <a href="./hinweise.html">Quellen & Hinweise</a>

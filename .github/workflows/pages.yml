@@ -4,8 +4,13 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
+      publication_mode:
+        description: Preview keeps legal drafts visible; reviewed requires complete legal configuration
+        type: choice
+        options: [preview, reviewed]
+        default: preview
       publish:
-        description: Publish reviewed release to GitHub Pages
+        description: Publish the selected version to GitHub Pages
         type: boolean
         default: false
 permissions:
@@ -44,10 +49,11 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - name: Validate owner details and build reviewed release
+      - name: Build selected publication mode
         run: npm run build
         env:
-          CHRONIK_PUBLISH: 'true'
+          CHRONIK_PUBLISH: ${{ inputs.publication_mode == 'reviewed' && 'true' || 'false' }}
+          CHRONIK_PUBLIC_PREVIEW: ${{ inputs.publication_mode == 'preview' && 'true' || 'false' }}
           CHRONIK_LEGAL_JSON: ${{ secrets.CHRONIK_LEGAL_JSON }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
