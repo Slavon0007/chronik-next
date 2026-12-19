@@ -233,6 +233,15 @@ def main(argv: list[str] | None = None) -> int:
     if not unique and not args.offline:
         LOGGER.error("No verified events; keeping previous export unchanged")
         return 1
+    # Retain only future records from sources that failed or returned no data.
+    # The global regression guard above still blocks catastrophic partial runs.
+    from .continuity import retain_previous
+    unique, retained = retain_previous(unique, baseline, health, today)
+    summary['retained_previous'] = retained
+    health['retained_previous'] = retained
+    health['published_active'] = len(unique)
+    if args.health_out:
+        write_report(health, args.health_out)
     write_events_json(unique, args.out, summary)
 
     if args.publish:

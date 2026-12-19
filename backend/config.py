@@ -74,6 +74,7 @@ class Settings:
             nominatim_url=os.environ.get("NOMINATIM_URL", "https://nominatim.openstreetmap.org").rstrip("/"),
             geocode_delay_seconds=float(os.environ.get("GEOCODE_DELAY_SECONDS", "1.1")),
             request_timeout_seconds=float(os.environ.get("REQUEST_TIMEOUT_SECONDS", "20")),
+            http_attempts=int(os.environ.get("HTTP_ATTEMPTS", "3")),
             max_bytes=int(os.environ.get("MAX_PAGE_BYTES", "2500000")),
             max_pages_per_source=int(os.environ.get("MAX_PAGES_PER_SOURCE", "2")),
             cache_ttl_hours=float(os.environ.get("CACHE_TTL_HOURS", "12")),
