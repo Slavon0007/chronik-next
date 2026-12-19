@@ -12,6 +12,9 @@ from .models import EventDraft
 def retain_previous(events, baseline, health, today):
     failed = {r['name'] for r in health.get('sources', [])
               if r.get('errors') or r.get('extracted') == 0}
+    # Already accepted organizer entries are part of the static baseline.
+    # Keep them until expiry even though the old form service is disabled.
+    failed.add('Veranstaltermeldung')
     retained = []
     for row in baseline.get('events', []):
         if row.get('source_name') not in failed:

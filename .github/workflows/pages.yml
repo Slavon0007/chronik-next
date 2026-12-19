@@ -91,7 +91,9 @@ jobs:
           mkdir -p .cache
           SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
           curl --fail --silent --show-error --location --retry 2 --max-time 40 "$SITE/events.json" -o .cache/baseline.json
-          curl --fail --silent --location --max-time 20 "$SITE/discovery-report.json" -o .cache/previous-discovery.json || true
+          if ! curl --fail --silent --location --max-time 20 "$SITE/discovery-report.json" -o .cache/previous-discovery.json; then
+            cp public/discovery-report.json .cache/previous-discovery.json
+          fi
           python -m backend.continuity --baseline .cache/baseline.json --seed-cache .cache/geocode.json
       - name: Discover additional regional sources weekly
         if: github.event_name == 'schedule' || inputs.refresh_catalogue

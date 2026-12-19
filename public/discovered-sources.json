@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-12-08T13:12:04.784204+00:00",
+  "sources": [
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-bad-liebenzell?termin=2027-09-25",
+      "region": "Baden-Württemberg",
+      "validated_at": "2026-12-08T13:11:15.466954+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/ritterfest-himmelfahrt-schlossgut-altlandsberg-altlandsberg?termin=2027-05-06",
+      "region": "Brandenburg",
+      "validated_at": "2026-12-08T13:11:17.203816+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-braunfels?termin=2027-08-27",
+      "region": "Hessen",
+      "validated_at": "2026-12-08T13:11:19.428970+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/9-wikingertage-goehren-goehren?termin=2027-08-27",
+      "region": "Mecklenburg-Vorpommern",
+      "validated_at": "2026-12-08T13:11:20.572381+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mps-mittelalterliches-phantasie-spectaculum-bueckeburg?termin=2027-07-24",
+      "region": "Niedersachsen",
+      "validated_at": "2026-12-08T13:11:21.738772+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-boppard?termin=2027-06-19",
+      "region": "Rheinland-Pfalz",
+      "validated_at": "2026-12-08T13:11:23.994993+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterlicher-fruehlingsmarkt-freisen-freisen?termin=2027-04-30",
+      "region": "Saarland",
+      "validated_at": "2026-12-08T13:11:25.114992+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterspektakel-auf-burg-dueben-bad-dueben?termin=2027-04-03",
+      "region": "Sachsen",
+      "validated_at": "2026-12-08T13:11:26.287774+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterspektakel-auf-schloss-bernburg-bernburg?termin=2027-04-30",
+      "region": "Sachsen-Anhalt",
+      "validated_at": "2026-12-08T13:11:27.408276+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-ahorntal?termin=2027-05-27",
+      "region": "Bayern",
+      "validated_at": "2026-12-08T13:11:28.816001+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/wikingerfest-eckernfoerde-eckernfoerde?termin=2027-07-09",
+      "region": "Schleswig-Holstein",
+      "validated_at": "2026-12-08T13:11:48.385686+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/thueringer-ritterturnier-kranichfeld?termin=2027-10-02",
+      "region": "Thüringen",
+      "validated_at": "2026-12-08T13:11:49.516166+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/oster-ritterturnier-schloss-lembeck-dorsten?termin=2027-03-27",
+      "region": "Nordrhein-Westfalen",
+      "validated_at": "2026-12-08T13:11:54.548900+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-und-weihnachtsmarkt-in-esslingen-esslingen?termin=2026-11-24",
+      "region": "Baden-Württemberg",
+      "validated_at": "2026-12-08T13:11:28.683672+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://www.carnica-spectaculi.de/veranstaltung/ritterfest-oranienburg/",
+      "region": "Brandenburg",
+      "validated_at": "2026-12-08T13:11:33.118551+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterspectaculum-burg-greifenstein?termin=2027-07-16",
+      "region": "Hessen",
+      "validated_at": "2026-12-08T13:11:33.282978+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://www.goehren-ruegen.de/veranstaltung/10-wikingertage/",
+      "region": "Mecklenburg-Vorpommern",
+      "validated_at": "2026-12-08T13:11:34.465820+00:00",
+      "event_count": 3
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterlicher-adventsmarkt-boppard-boppard?termin=2027-12-04",
+      "region": "Rheinland-Pfalz",
+      "validated_at": "2026-12-08T13:11:36.011384+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/23-wikinger-auf-burg-rabenstein-chemnitz?termin=2027-10-02",
+      "region": "Sachsen",
+      "validated_at": "2026-12-08T13:11:37.141225+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/wikinger-auf-burg-regenstein-blankenburg?termin=2027-03-27",
+      "region": "Sachsen-Anhalt",
+      "validated_at": "2026-12-08T13:11:38.274946+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterlicher-weihnachtsmarkt-in-erlangen-erlangen?termin=2026-11-23",
+      "region": "Bayern",
+      "validated_at": "2026-12-08T13:11:41.330469+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://mittelaltermarkt-info.de/event-pro/mittelaltermarkt-und-weihnachtsmarkt-in-esslingen/",
+      "region": "Baden-Württemberg",
+      "validated_at": "2026-12-08T13:11:41.152597+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterspektakel-zu-beeskow-beeskow?termin=2027-05-29",
+      "region": "Brandenburg",
+      "validated_at": "2026-12-08T13:11:41.616196+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-schloss-hadamar-hadamar?termin=2027-07-10",
+      "region": "Hessen",
+      "validated_at": "2026-12-08T13:11:42.749132+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/die-wikinger-kommen-insel-poel?termin=2027-07-16",
+      "region": "Mecklenburg-Vorpommern",
+      "validated_at": "2026-12-08T13:11:43.847967+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalter-weihnacht-dresden?termin=2026-11-25",
+      "region": "Sachsen",
+      "validated_at": "2026-12-08T13:11:46.135918+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterspektakel-auf-burg-regenstein-blankenburg?termin=2027-05-15",
+      "region": "Sachsen-Anhalt",
+      "validated_at": "2026-12-08T13:11:47.269488+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://mittelaltermarkt-info.de/event-pro/mittelalterlicher-weihnachtsmarkt-in-erlangen/",
+      "region": "Bayern",
+      "validated_at": "2026-12-08T13:11:50.749660+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelalterfest-auf-der-murginsel-gernsbach?termin=2027-05-01",
+      "region": "Baden-Württemberg",
+      "validated_at": "2026-12-08T13:11:50.535341+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/ritterfest-diedersdorf?termin=2027-04-10",
+      "region": "Brandenburg",
+      "validated_at": "2026-12-08T13:11:50.917953+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/mittelaltermarkt-heusenstamml?termin=2027-10-09",
+      "region": "Hessen",
+      "validated_at": "2026-12-08T13:11:52.037356+00:00",
+      "event_count": 1
+    },
+    {
+      "url": "https://dielegende.de/maerkte/wikingerfest-malchow?termin=2027-08-07",
+      "region": "Mecklenburg-Vorpommern",
+      "validated_at": "2026-12-08T13:12:04.780657+00:00",
+      "event_count": 1
+    }
+  ]
+}

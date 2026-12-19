@@ -17,6 +17,12 @@ class ContinuityTests(unittest.TestCase):
         self.assertEqual([e.title for e in kept],['Wintermarkt'])
         self.assertEqual(n,1)
 
+    def test_saved_organizer_entry_does_not_require_the_old_api(self):
+        old = event(source='Veranstaltermeldung').to_dict()
+        kept,n = retain_previous([],{'events':[old]},{'sources':[]},TODAY)
+        self.assertEqual(n,1)
+        self.assertEqual(kept[0].source_name,'Veranstaltermeldung')
+
     def test_new_and_old_copy_are_deduplicated(self):
         fresh=event()
         kept,n=retain_previous([fresh],{'events':[fresh.to_dict()]},{'sources':[{'name':'Calendar','errors':['timeout'],'extracted':1}]},TODAY)
