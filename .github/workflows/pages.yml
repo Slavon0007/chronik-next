@@ -1,0 +1,58 @@
+name: Prepare and publish Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish reviewed release to GitHub Pages
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: node --test scripts/legal.test.mjs
+      - run: npm run build
+  publish:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && vars.CHRONIK_PUBLISH_APPROVED == 'true'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Validate owner details and build reviewed release
+        run: npm run build
+        env:
+          CHRONIK_PUBLISH: 'true'
+          CHRONIK_LEGAL_JSON: ${{ secrets.CHRONIK_LEGAL_JSON }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Deploy reviewed site
+        id: deployment
+        uses: actions/deploy-pages@v4

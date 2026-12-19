@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "seeds": [
+    {
+      "region": "Baden-Württemberg",
+      "url": "https://dielegende.de/regionen/baden-wuerttemberg"
+    },
+    {
+      "region": "Bayern",
+      "url": "https://dielegende.de/regionen/bayern"
+    },
+    {
+      "region": "Berlin",
+      "url": "https://dielegende.de/regionen/berlin"
+    },
+    {
+      "region": "Brandenburg",
+      "url": "https://dielegende.de/regionen/brandenburg"
+    },
+    {
+      "region": "Bremen",
+      "url": "https://dielegende.de/regionen/bremen"
+    },
+    {
+      "region": "Hamburg",
+      "url": "https://dielegende.de/regionen/hamburg"
+    },
+    {
+      "region": "Hessen",
+      "url": "https://dielegende.de/regionen/hessen"
+    },
+    {
+      "region": "Mecklenburg-Vorpommern",
+      "url": "https://dielegende.de/regionen/mecklenburg-vorpommern"
+    },
+    {
+      "region": "Niedersachsen",
+      "url": "https://dielegende.de/regionen/niedersachsen"
+    },
+    {
+      "region": "Nordrhein-Westfalen",
+      "url": "https://dielegende.de/regionen/nordrhein-westfalen"
+    },
+    {
+      "region": "Rheinland-Pfalz",
+      "url": "https://dielegende.de/regionen/rheinland-pfalz"
+    },
+    {
+      "region": "Saarland",
+      "url": "https://dielegende.de/regionen/saarland"
+    },
+    {
+      "region": "Sachsen",
+      "url": "https://dielegende.de/regionen/sachsen"
+    },
+    {
+      "region": "Sachsen-Anhalt",
+      "url": "https://dielegende.de/regionen/sachsen-anhalt"
+    },
+    {
+      "region": "Schleswig-Holstein",
+      "url": "https://dielegende.de/regionen/schleswig-holstein"
+    },
+    {
+      "region": "Thüringen",
+      "url": "https://dielegende.de/regionen/thueringen"
+    },
+    {
+      "region": "Deutschland",
+      "url": "https://mittelaltermarkt-info.de/mittelalterliche-veranstaltungen-in-den-bundeslaendern-von-deutschland/"
+    },
+    {
+      "region": "Deutschland",
+      "url": "https://www.burgenstrasse.de/Urlaubstipps/Veranstaltungen.html"
+    },
+    {
+      "region": "Deutschland",
+      "url": "https://mittelalter-netzwerk.de/veranstaltungen"
+    },
+    {
+      "region": "Bayern",
+      "url": "https://www.tourismus-feuchtwangen.de/veranstaltungen/"
+    },
+    {
+      "region": "Schleswig-Holstein",
+      "url": "https://www.stadtmarketing-moelln.de/event/spektakulum-mulne"
+    }
+  ]
+}

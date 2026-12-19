@@ -1,0 +1,19 @@
+{
+  "name": "",
+  "street": "",
+  "postalCode": "",
+  "city": "",
+  "country": "Deutschland",
+  "email": "",
+  "additionalContact": "",
+  "authorityName": "",
+  "authorityUrl": "",
+  "privacyReviewed": false,
+  "hostingReviewed": false,
+  "sourceRightsReviewed": false,
+  "hostingDetails": "",
+  "hostingRetention": "",
+  "emailProvider": "",
+  "emailRetention": "",
+  "catalogueRetention": ""
+}

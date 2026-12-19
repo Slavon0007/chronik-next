@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "notes": "Chronik source catalogue. Only public event pages; the collector respects robots.txt and rate limits.",
+  "defaults": {
+    "max_pages": 1
+  },
+  "sources": [
+    {
+      "slug": "festa-medievale",
+      "name": "Festa Medievale",
+      "url": "https://festa-medievale.de/",
+      "category": "markt",
+      "max_pages": 9,
+      "enabled": true,
+      "link_selector": "//a[contains(concat(' ',normalize-space(@class),' '),' entry ')][not(.//*[contains(@class,'entry-meta')][contains(.,'voraussichtlich') or contains(.,'wieder') or contains(.,'abgesagt') or contains(.,'verschoben')])]/@href"
+    },
+    {
+      "slug": "historische-tage-scherneck",
+      "name": "Historische Tage Scherneck",
+      "url": "https://historischer-markt-scherneck.de/programm.html",
+      "category": "markt",
+      "max_pages": 2,
+      "enabled": true,
+      "link_selector": "//a[false()]/@href",
+      "extra_urls": [
+        "https://www.kunst-kultur-garten.de/"
+      ]
+    },
+    {
+      "slug": "mps-spectaculum",
+      "name": "Mittelalterlich Phantasie Spectaculum",
+      "url": "https://spectaculum.de/",
+      "category": "markt",
+      "max_pages": 16,
+      "fixture": "mps.html",
+      "notes": "Validated homepage season cards, excluding provisional unlinked dates.",
+      "enabled": true,
+      "requested_url": "https://spectaculum.de"
+    },
+    {
+      "slug": "burg-satzvey",
+      "name": "Burg Satzvey",
+      "url": "https://www.burgsatzvey.de/veranstaltungen/",
+      "category": "markt",
+      "max_pages": 1,
+      "fixture": "satzvey.html",
+      "notes": "Wasserburg event calendar: markets, tournaments, cosplay.",
+      "enabled": true,
+      "location": {
+        "name": "Burg Satzvey",
+        "address": {
+          "streetAddress": "An der Burg 3",
+          "postalCode": "53894",
+          "addressLocality": "Mechernich"
+        }
+      }
+    },
+    {
+      "slug": "burg-ronneburg",
+      "name": "Burg Ronneburg",
+      "url": "https://www.burg-ronneburg.de/veranstaltungen",
+      "category": "markt",
+      "max_pages": 1,
+      "fixture": "ronneburg.html",
+      "notes": "Small castle calendar in Hesse with Christmas and summer markets.",
+      "enabled": false
+    },
+    {
+      "slug": "ritterturnier-dill",
+      "name": "Historisches Ritterturnier zu Dill",
+      "url": "https://historisches-treiben.dill-hunsrueck.de/",
+      "category": "turnier",
+      "enabled": true,
+      "location": {
+        "name": "Burg Dill und Ortskern",
+        "address": {
+          "postalCode": "55487",
+          "addressLocality": "Dill"
+        },
+        "geo": {
+          "latitude": 49.916,
+          "longitude": 7.34532
+        }
+      }
+    },
+    {
+      "slug": "kaltenberg",
+      "name": "Schloss Kaltenberg",
+      "url": "https://www.kaltenberg.de/ritterturnier",
+      "category": "turnier",
+      "max_pages": 1,
+      "enabled": false
+    },
+    {
+      "slug": "landshuter-hochzeit",
+      "name": "Landshuter Hochzeit 1475",
+      "url": "https://www.landshuter-hochzeit.de",
+      "category": "reenactment",
+      "max_pages": 1,
+      "enabled": false
+    },
+    {
+      "slug": "drachenfest",
+      "name": "Drachenfest",
+      "url": "https://www.drachenfest-ticketshop.info/termine-df-und-zdl",
+      "category": "larp",
+      "max_pages": 1,
+      "enabled": true,
+      "requested_url": "https://drachenfest.info",
+      "notes": "Official date page linked by DrachenFest; main site returned HTTP 503."
+    },
+    {
+      "slug": "epic-empires",
+      "name": "Epic Empires",
+      "url": "https://www.epic-empires.de",
+      "category": "larp",
+      "max_pages": 1,
+      "enabled": false
+    },
+    {
+      "slug": "conquest",
+      "name": "ConQuest of Myths",
+      "url": "https://www.conquest-of-myths.de",
+      "category": "larp",
+      "max_pages": 1,
+      "enabled": false
+    },
+    {
+      "slug": "dokomi",
+      "name": "DoKomi",
+      "url": "https://www.dokomi.de/de/veranstaltung/wann-und-wo",
+      "category": "cosplay",
+      "max_pages": 1,
+      "enabled": true,
+      "location": {
+        "name": "Messe Düsseldorf",
+        "address": {
+          "streetAddress": "Am Staad",
+          "postalCode": "40474",
+          "addressLocality": "Düsseldorf"
+        }
+      }
+    },
+    {
+      "slug": "animagic",
+      "name": "AnimagiC",
+      "url": "https://animagic.de/",
+      "category": "cosplay",
+      "max_pages": 1,
+      "enabled": true,
+      "location": {
+        "name": "Rosengarten Mannheim",
+        "address": {
+          "addressLocality": "Mannheim"
+        }
+      }
+    },
+    {
+      "slug": "mittelaltermarkt-kalender",
+      "name": "Mittelaltermarkt.de",
+      "url": "https://www.mittelaltermarkt.de/termine",
+      "category": "markt",
+      "max_pages": 3,
+      "enabled": false
+    },
+    {
+      "slug": "larpkalender",
+      "name": "LARP-Kalender",
+      "url": "https://www.larpkalender.de/termine",
+      "category": "larp",
+      "max_pages": 10,
+      "enabled": true,
+      "pagination_selector": "//a[normalize-space(.)=\">>\"]/@href",
+      "notes": "Follow explicit next-page links, bounded to ten pages; do not crawl individual ads or search forms."
+    },
+    {
+      "slug": "wartburg",
+      "name": "Wartburg",
+      "url": "https://www.wartburg.de/de/veranstaltungen",
+      "category": "markt",
+      "max_pages": 1,
+      "enabled": false
+    },
+    {
+      "slug": "burg-altena",
+      "name": "Burg Altena",
+      "url": "https://www.burg-altena.de/veranstaltungen",
+      "category": "turnier",
+      "max_pages": 1,
+      "enabled": false
+    },
+    {
+      "slug": "suendenfrei",
+      "name": "Sündenfrei",
+      "url": "https://www.suendenfrei.tv/terminuebersicht",
+      "category": "markt",
+      "max_pages": 1,
+      "enabled": true
+    },
+    {
+      "slug": "mittelalterkalender",
+      "name": "Mittelalterkalender",
+      "url": "https://mittelalterkalender.info/",
+      "category": "markt",
+      "max_pages": 3,
+      "extra_urls": [
+        "https://www.mittelalterkalender.info/mittelaltermarkt/historische-feste-mittelaltermaerkte-und-fantasy-festivals-2027-nach-datum.php",
+        "https://www.mittelalterkalender.info/mittelaltermarkt/mittelalterfeste-2026-nach-datum.php"
+      ],
+      "enabled": true
+    },
+    {
+      "slug": "larp-radar",
+      "name": "Larp Radar",
+      "url": "https://larp-radar.com/de/larps/country/germany",
+      "requested_url": "https://larp-radar.com/de",
+      "category": "larp",
+      "enabled": true,
+      "max_pages": 16,
+      "link_selector": "//a[starts-with(@href,\"/de/larp/\")]/@href"
+    },
+    {
+      "slug": "eventgilde",
+      "name": "EventGilde",
+      "url": "https://eventgilde.com/events",
+      "requested_url": "https://eventgilde.com",
+      "category": "markt",
+      "enabled": true,
+      "max_pages": 24,
+      "link_selector": "//a[contains(@class,\"event-card\") and starts-with(@href,\"/event/\")]/@href",
+      "extra_urls": [
+        "https://eventgilde.com/mittelaltermaerkte/2027"
+      ]
+    },
+    {
+      "slug": "live-adventure",
+      "name": "Realms of Mythodea / Live Adventure",
+      "url": "https://realmsofmythodea.com/",
+      "requested_url": "https://live-adventure.de",
+      "category": "larp",
+      "enabled": true,
+      "max_pages": 8,
+      "notes": "Live Adventure redirects to the current organizer site.",
+      "link_selector": "//a[contains(.,\"WEITERLESEN\")]/@href"
+    },
+    {
+      "slug": "histofaber",
+      "name": "HistoFaber",
+      "url": "https://histofaber.de/termine-und-veranstaltungen/termine-2026",
+      "requested_url": "https://histofaber.de",
+      "category": "reenactment",
+      "enabled": false,
+      "max_pages": 1,
+      "notes": "HTTP 503 on homepage and calendar during validation 2026-11-03; adapter pending."
+    },
+    {
+      "slug": "history-event",
+      "name": "History Event",
+      "url": "https://history-event.de/",
+      "requested_url": "https://history-event.de",
+      "category": "reenactment",
+      "enabled": false,
+      "max_pages": 1,
+      "notes": "HTTP 503 during validation 2026-11-03; adapter pending."
+    },
+    {
+      "slug": "vehi-mercatus",
+      "name": "Vehi Mercatus",
+      "url": "https://vehi-mercatus.de/marktkalender/",
+      "requested_url": "https://vehi-mercatus.de/marktkalender",
+      "category": "markt",
+      "enabled": false,
+      "max_pages": 1,
+      "notes": "HTTP 401 for calendar and year page during validation 2026-11-03; no authentication bypass attempted."
+    },
+    {
+      "slug": "marktkalendarium",
+      "name": "Marktkalendarium",
+      "url": "https://marktkalendarium.de/maerkte2027.php",
+      "category": "markt",
+      "max_pages": 4,
+      "enabled": true,
+      "link_selector": "//a[starts-with(@href,'maerkte20') and substring-after(@href,'.')='php']/@href"
+    },
+    {
+      "slug": "mittelalter-netzwerk",
+      "name": "Mittelalter Netzwerk",
+      "url": "https://mittelalter-netzwerk.de/veranstaltungen",
+      "category": "reenactment",
+      "max_pages": 1,
+      "enabled": true
+    },
+    {
+      "slug": "burgenstrasse",
+      "name": "Die Burgenstraße – Tourismuskalender",
+      "url": "https://www.burgenstrasse.de/Urlaubstipps/Veranstaltungen.html",
+      "category": "markt",
+      "enabled": true,
+      "max_pages": 1,
+      "require_topic": true
+    },
+    {
+      "slug": "regional-bei-dir",
+      "name": "Regional bei dir – Mittelaltermärkte",
+      "url": "https://regional-bei-dir.de/mittelaltermaerkte-2026/",
+      "category": "markt",
+      "enabled": true,
+      "max_pages": 24,
+      "require_topic": true,
+      "link_selector": "//a[contains(@href,\"/events/\")]/@href"
+    },
+    {
+      "slug": "stadtmarketing-moelln",
+      "name": "Stadtmarketing Mölln",
+      "url": "https://www.stadtmarketing-moelln.de/event/spektakulum-mulne",
+      "category": "markt",
+      "enabled": true,
+      "max_pages": 1,
+      "require_topic": true
+    },
+    {
+      "slug": "wasserburg-heldrungen",
+      "name": "Wasserburg Heldrungen",
+      "url": "https://www.wasserburg-heldrungen.info/mittelaltermarkt/",
+      "category": "markt",
+      "enabled": true,
+      "max_pages": 1,
+      "require_topic": true,
+      "location": {
+        "name": "Wasserburg Heldrungen",
+        "address": {
+          "streetAddress": "Schloßstraße 13",
+          "postalCode": "06577",
+          "addressLocality": "Heldrungen"
+        }
+      }
+    }
+  ]
+}

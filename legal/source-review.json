@@ -1,0 +1,189 @@
+{
+  "note": "Review facts, copied texts, database rights and personal data. Public availability alone is not permission.",
+  "sources": [
+    {
+      "source": "www.mittelalterkalender.info",
+      "name": "Mittelalterkalender",
+      "events": 187,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "marktkalendarium.de",
+      "name": "Marktkalendarium",
+      "events": 124,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.eventgilde.com",
+      "name": "EventGilde",
+      "events": 22,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "mittelalter-netzwerk.de",
+      "name": "Mittelalter Netzwerk",
+      "events": 32,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "dielegende.de",
+      "name": "Webfund: dielegende.de",
+      "events": 7,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.larpkalender.de",
+      "name": "LARP-Kalender",
+      "events": 84,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.burgsatzvey.de",
+      "name": "Burg Satzvey",
+      "events": 4,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.suendenfrei.tv",
+      "name": "Sündenfrei",
+      "events": 38,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.burgenstrasse.de",
+      "name": "Die Burgenstraße – Tourismuskalender",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "spectaculum.de",
+      "name": "Mittelalterlich Phantasie Spectaculum",
+      "events": 9,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "chronik-organizer.slavkaklimov.workers.dev",
+      "name": "Veranstaltermeldung",
+      "events": 15,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "realmsofmythodea.com",
+      "name": "Realms of Mythodea / Live Adventure",
+      "events": 3,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "historischer-markt-scherneck.de",
+      "name": "Historische Tage Scherneck",
+      "events": 3,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.kunst-kultur-garten.de",
+      "name": "Historische Tage Scherneck",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.drachenfest-ticketshop.info",
+      "name": "Drachenfest",
+      "events": 3,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "festa-medievale.de",
+      "name": "Festa Medievale",
+      "events": 5,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.rattenbaecker.de",
+      "name": "Die Rattenbäcker",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "historisches-treiben.dill-hunsrueck.de",
+      "name": "Historisches Ritterturnier zu Dill",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "regional-bei-dir.de",
+      "name": "Regional bei dir – Mittelaltermärkte",
+      "events": 3,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.dokomi.de",
+      "name": "DoKomi",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "animagic.de",
+      "name": "AnimagiC",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.goehren-ruegen.de",
+      "name": "Webfund: goehren-ruegen.de",
+      "events": 3,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    },
+    {
+      "source": "www.moelln-tourismus.de",
+      "name": "Stadtmarketing Mölln",
+      "events": 1,
+      "rightsStatus": "not_reviewed",
+      "basisOrPermission": "",
+      "personalDataReview": ""
+    }
+  ]
+}
